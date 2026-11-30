@@ -56,7 +56,7 @@ Es una **herramienta complementaria**: sitúa al estudiante en una situación de
 
 ### El viaje del usuario
 
-1. **Consentimiento y vinculación**: el estudiante acepta el consentimiento; el visor crea la sesión y muestra un PIN, que el especialista ingresa en el dashboard para habilitar el inicio.
+1. **Consentimiento y vinculación**: el estudiante confirma su participación; el visor crea la sesión y muestra un PIN, que el especialista ingresa en el dashboard para habilitar el inicio.
 2. **Sala de espera**: el estudiante elige el tema de su presentación y responde el formulario inicial sobre cómo se siente.
 3. **Oficina (modo fácil)**: presentación ante una sola persona, con respiración guiada previa e interrupciones como ruido y la falla simulada del computador.
 4. **Salón (modo difícil)**: presentación ante más público y con más distracciones, también con respiración guiada previa.
