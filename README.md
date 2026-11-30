@@ -56,13 +56,14 @@ Es una **herramienta complementaria**: sitúa al estudiante en una situación de
 
 ### El viaje del usuario
 
-1. **Sala de espera**: el estudiante elige el tema de su presentación y responde el formulario inicial sobre cómo se siente.
-2. **Oficina (modo fácil)**: presentación ante una sola persona, con respiración guiada previa e interrupciones como ruido y la falla simulada del computador.
-3. **Salón (modo difícil)**: presentación ante más público y con más distracciones, también con respiración guiada previa.
-4. **Retroalimentación**: respiración guiada y formulario final, que permite comparar el estado emocional del inicio y del final.
-5. **Cierre**: minijuego de recolección de patitos en una sala *cozy*, como descompresión positiva.
+1. **Consentimiento y vinculación**: el estudiante acepta el consentimiento; el visor crea la sesión y muestra un PIN, que el especialista ingresa en el dashboard para habilitar el inicio.
+2. **Sala de espera**: el estudiante elige el tema de su presentación y responde el formulario inicial sobre cómo se siente.
+3. **Oficina (modo fácil)**: presentación ante una sola persona, con respiración guiada previa e interrupciones como ruido y la falla simulada del computador.
+4. **Salón (modo difícil)**: presentación ante más público y con más distracciones, también con respiración guiada previa.
+5. **Retroalimentación**: respiración guiada y formulario final, que permite comparar el estado emocional del inicio y del final.
+6. **Cierre**: minijuego de recolección de patitos en una sala *cozy*, como descompresión positiva.
 
-Todo el viaje del usuario queda registrado de forma **anónima**: ningún dato identifica a un estudiante y cada apoderado autoriza la participación mediante consentimiento informado.
+Todo el viaje del usuario queda registrado de forma **anónima**: ningún dato identifica a un estudiante y cada apoderado autoriza la participación mediante consentimiento informado. Además, a pedido del docente y en línea con la ley de protección de datos personales, ninguna sesión comienza sin que el especialista la confirme con el PIN.
 
 ## Estado del proyecto
 
@@ -73,7 +74,7 @@ Todo el viaje del usuario queda registrado de forma **anónima**: ningún dato i
 | Pruebas de campo (del 5 de octubre al 1 de noviembre) | ✅ Completado: 27 registros de estudiantes |
 | Informe final (2.6, español e inglés) | ✅ Completado |
 | Evaluación formativa con el docente | ✅ 9 de noviembre |
-| Presentación final (Fase 3) | ✅ 16 de noviembre |
+| Presentación final ante la comisión (Fase 3) | 🟡 2 de diciembre |
 | Transmisión de datos al equipo de IA | 🟡 En curso |
 
 ### Resultados
@@ -145,7 +146,7 @@ La arquitectura es **serverless** y está descrita íntegramente como código co
 
 Identificador anónimo y edad elegida de una lista, sin fecha de nacimiento; no se almacena nombre, RUT ni correo.
 
-El formulario inicial pregunta la edad y, en una escala de 9 caritas que van del verde al rojo: ¿Cómo te sientes hoy?, ¿Te sientes nervioso?, ¿Te sientes preocupado? y ¿Te sientes preparado?; además pregunta el género, con una opción para no responder El formulario final de la retroalimentación vuelve a registrar el estado emocional para comparar el inicio con el final.
+El formulario inicial pregunta la edad y, en una escala de 9 caritas que van del verde al rojo: ¿Cómo te sientes hoy?, ¿Te sientes nervioso?, ¿Te sientes preocupado? y ¿Te sientes preparado?; además pregunta el género, con una opción para no responder. El formulario final de la retroalimentación vuelve a registrar el estado emocional para comparar el inicio con el final.
 
 ## Documentación técnica
 
@@ -153,7 +154,7 @@ Disponible en `Fase 2/Evidencias Proyecto/Evidencias de documentación/`:
 
 | Documento | Contenido |
 |---|---|
-| `ERS_EmotionLab.docx` | Especificación de Requerimientos v2.0 (RF y RNF verificables) |
+| `ERS_EmotionLab.docx` | Especificación de Requerimientos v2.1 (RF y RNF verificables) |
 | `Documento_Diseno_EmotionLab.docx` | Arquitectura, modelo de datos, UML (casos de uso, componentes, secuencia y clases), decisiones técnicas y despliegue |
 | `Gestion_Agil_EmotionLab.docx` | Product Vision, Product Backlog, tablero, Definition of Done, fichas de ciclo y retrospectivas |
 | `Product_Backlog_EmotionLab.xlsx` | Historias de usuario con criterios de aceptación |
@@ -197,7 +198,7 @@ Las pruebas de campo se extendieron por la confirmación tardía de los colegios
 
 | # | Hito | Estado |
 |---|---|---|
-| 1 | Documentación formal (Acta de Constitución, ERS v2.0) | ✅ Completado |
+| 1 | Documentación formal (Acta de Constitución, ERS v2.1) | ✅ Completado |
 | 2 | Diseño de la experiencia (escenarios, viaje del usuario, gamificación, identidad visual) | ✅ Completado |
 | 3 | Prototipo funcional VR: APK v0.1.0 | ✅ Completado |
 | 4 | Arquitectura de datos definida, desplegada y documentada | ✅ Completado |
