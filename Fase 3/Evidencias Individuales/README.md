@@ -2,9 +2,9 @@
 
 | Archivo | Estado |
 |---|---|
-| `Quiero_Constanza_3.1_APT122_DiarioReflexionFase3.docx` | ✅ Entregado |
-| `Ampuero_Kathleen_3.1_APT122_DiarioReflexionFase3.docx` | ✅ Entregado |
-| `Perez_Katalina_3.1_APT122_DiarioReflexionFase3.docx` | 🟡 Pendiente |
-| `Quiero_Constanza_3.2_APT122_AutoevaluacionFase3.docx` | ✅ Entregado |
-| `Ampuero_Kathleen_3.2_APT122_AutoevaluacionFase3.docx` | ✅ Entregado |
-| `Perez_Katalina_3.2_APT122_AutoevaluacionFase3.docx` | 🟡 Pendiente |
+| `QUIERO_CONSTANZA_3.1_APT122_DiarioReflexionFase3.docx` | ✅ Entregado |
+| `AMPUERO_KATHLEEN_3.1_APT122_DiarioReflexionFase3.docx` | ✅ Entregado |
+| `PEREZ_KATALINA_3.1_APT122_DiarioReflexionFase3.docx` | ✅ Entregado |
+| `QUIERO_CONSTANZA_3.2_APT122_AutoevaluacionFase3.docx` | ✅ Entregado |
+| `AMPUERO_KATHLEEN_3.2_APT122_AutoevaluacionFase3.docx` | ✅ Entregado |
+| `PEREZ_KATALINA_3.2_APT122_AutoevaluacionFase3.docx` | ✅ Entregado |

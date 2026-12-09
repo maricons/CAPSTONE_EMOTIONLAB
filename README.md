@@ -74,7 +74,7 @@ Todo el viaje del usuario queda registrado de forma **anónima**: ningún dato i
 | Pruebas de campo (del 5 de octubre al 1 de noviembre) | ✅ Completado: 27 registros de estudiantes |
 | Informe final (2.6, español e inglés) | ✅ Completado |
 | Evaluación formativa con el docente | ✅ 9 de noviembre |
-| Presentación final ante la comisión (Fase 3) | 🟡 2 de diciembre |
+| Presentación final ante la comisión (Fase 3) | ✅ 2 de diciembre |
 | Transmisión de datos al equipo de IA | 🟡 En curso |
 
 ### Resultados
@@ -190,7 +190,7 @@ Duración total: **18 semanas**, del 10 de agosto al 13 de diciembre de 2026. Fa
 | Consentimientos informados | S5 – S7 | ✅ Completado |
 | Pruebas de campo | S9 – S12 | ✅ Completado (27 estudiantes) |
 | Transmisión de datos a AWS | S10 – S15 | 🟡 En curso |
-| Cierre y defensa final | S14 – S18 | 🟡 En curso |
+| Cierre y defensa final | S14 – S18 | ✅ Completado |
 
 Las pruebas de campo se extendieron por la confirmación tardía de los colegios. La transmisión de datos sigue en curso porque, tras el problema con la cuenta de AWS, el equipo de IA tuvo que procesar parte de los datos de forma manual.
 
@@ -229,9 +229,9 @@ Estructura oficial de entregables de la asignatura (✅ entregado · 🟡 pendie
 ```
 Fase 1/
 ├── Evidencias Individuales/
-│   ├── Apellido_Nombre_1.1_APT122_AutoevaluacionCompetenciasFase1.docx      ✅ ×3
-│   ├── Apellido_Nombre_1.2_APT122_DiarioReflexionFase1.docx                 ✅ ×3
-│   └── Apellido_Nombre_1.3_APT122_AutoevaluacionFase1.docx                  ✅ ×3
+│   ├── APELLIDO_NOMBRE_1.1_APT122_AutoevaluacionCompetenciasFase1.docx      ✅ ×3
+│   ├── APELLIDO_NOMBRE_1.2_APT122_DiarioReflexionFase1.docx                 ✅ ×3
+│   └── APELLIDO_NOMBRE_1.3_APT122_AutoevaluacionFase1.docx                  ✅ ×3
 └── Evidencias Grupales/
     ├── Presentación Proyecto.pptx                                           ✅
     ├── 1.4_APT122_FormativaFase1.docx                                       ✅
@@ -241,7 +241,7 @@ Fase 1/
 
 Fase 2/
 ├── Evidencias Individuales/
-│   └── Apellido_Nombre_2.1_APT122_DiarioReflexionFase2.docx                 ✅ ×3 (más 2.2 Autoevaluación)
+│   └── APELLIDO_NOMBRE_2.1_APT122_DiarioReflexionFase2.docx                 ✅ ×3 (más 2.2 Autoevaluación)
 ├── Evidencias Grupales/
 │   ├── 2.4_GuiaEstudiante_Fase 2_DesarrolloProyecto APT (Español).docx      ✅
 │   ├── 2.4_GuiaEstudiante_Fase 2_DesarrolloProyecto APT (Inglés).docx       ✅ Opt.
@@ -264,12 +264,12 @@ Fase 2/
 
 Fase 3/
 ├── Evidencias Individuales/
-│   ├── Quiero_Constanza_3.1_APT122_DiarioReflexionFase3.docx                ✅
-│   ├── Perez_Katalina_3.1_APT122_DiarioReflexionFase3.docx                  🟡
-│   ├── Ampuero_Kathleen_3.1_APT122_DiarioReflexionFase3.docx                🟡
-│   ├── Quiero_Constanza_3.2_APT122_AutoevaluacionFase3.docx                 ✅
-│   ├── Perez_Katalina_3.2_APT122_AutoevaluacionFase3.docx                   🟡
-│   └── Ampuero_Kathleen_3.2_APT122_AutoevaluacionFase3.docx                 🟡
+│   ├── QUIERO_CONSTANZA_3.1_APT122_DiarioReflexionFase3.docx                ✅
+│   ├── PEREZ_KATALINA_3.1_APT122_DiarioReflexionFase3.docx                  ✅
+│   ├── AMPUERO_KATHLEEN_3.1_APT122_DiarioReflexionFase3.docx                ✅
+│   ├── QUIERO_CONSTANZA_3.2_APT122_AutoevaluacionFase3.docx                 ✅
+│   ├── PEREZ_KATALINA_3.2_APT122_AutoevaluacionFase3.docx                   ✅
+│   └── AMPUERO_KATHLEEN_3.2_APT122_AutoevaluacionFase3.docx                 ✅
 └── Evidencias Grupales/
     ├── PLANILLA DE EVALUACIÓN FASE 3.xlsx                                   ✅ (enviada por correo)
     ├── Presentación Final del proyecto (Español).pptx                       ✅
